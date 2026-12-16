@@ -45,7 +45,7 @@ Add missing semantic tokens to `global.css` before using them in a component.
 `Uniwind.setTheme('light' | 'dark' | 'system')` controls the theme. Navigation colors,
 status-bar content, and native color props resolve the same theme without remounting screens.
 
-The app uses system fonts. `expo-font` remains installed because vector icons require it.
+The app uses system fonts and `expo-symbols` (SF Symbols on iOS, Material Symbols on Android and web); `expo-font` remains installed because `expo-symbols` loads Material Symbols on Android and web.
 The shared root toaster owns all notifications; screens call `toast` from `sonner-native`.
 
 ## API and state

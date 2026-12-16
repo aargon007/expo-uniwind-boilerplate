@@ -18,25 +18,25 @@ const settings = [
         id: 'account',
         title: 'Account Details',
         subtitle: 'Manage your personal information',
-        icon: 'person-circle-outline' as const,
+        icon: 'person-circle' as const,
     },
     {
         id: 'security',
         title: 'Security',
         subtitle: 'Password, 2FA and devices',
-        icon: 'shield-checkmark-outline' as const,
+        icon: 'shield-check' as const,
     },
     {
         id: 'notifications',
         title: 'Notifications',
         subtitle: 'Control what updates you receive',
-        icon: 'notifications-outline' as const,
+        icon: 'bell' as const,
     },
     {
         id: 'billing',
         title: 'Billing',
         subtitle: 'Invoices, cards and subscriptions',
-        icon: 'card-outline' as const,
+        icon: 'credit-card' as const,
     },
 ];
 
@@ -47,7 +47,7 @@ const ProfileScreen = () => {
                 <Card variant="primary" radius="3xl" className="mt-2 p-5">
                     <View className="flex-row items-center justify-between">
                         <View className="h-14 w-14 items-center justify-center rounded-full bg-on-primary-surface">
-                            <Icon name="person" size={30} textClassName="text-on-primary" />
+                            <Icon name="person-filled" size={30} textClassName="text-on-primary" />
                         </View>
                         <View className="rounded-full bg-on-primary-surface px-3 py-1">
                             <Text variant="caption" className="font-semibold text-on-primary">
@@ -93,19 +93,19 @@ const ProfileScreen = () => {
                                 label="Activity"
                                 variant="ghost"
                                 size="sm"
-                                leftIcon={<Icon name="pulse-outline" size={16} textClassName="text-text" />}
+                                leftIcon={<Icon name="activity" size={16} textClassName="text-text" />}
                             />
                             <Button
                                 label="Bookmarks"
                                 variant="ghost"
                                 size="sm"
-                                leftIcon={<Icon name="bookmark-outline" size={16} textClassName="text-text" />}
+                                leftIcon={<Icon name="bookmark" size={16} textClassName="text-text" />}
                             />
                             <Button
                                 label="Support"
                                 variant="ghost"
                                 size="sm"
-                                leftIcon={<Icon name="headset-outline" size={16} textClassName="text-text" />}
+                                leftIcon={<Icon name="support" size={16} textClassName="text-text" />}
                             />
                         </View>
                     </Section>
@@ -130,7 +130,7 @@ const ProfileScreen = () => {
                                 </Text>
                             </View>
 
-                            <Icon name="chevron-forward" size={18} textClassName="text-text-tertiary" />
+                            <Icon name="chevron-right" size={18} textClassName="text-text-tertiary" />
                         </TouchableOpacity>
                     ))}
                 </Card>

@@ -23,8 +23,7 @@ const MainTabsNavigator = () => {
                 freezeOnBlur: false,
                 popToTopOnBlur: true,
                 tabBarHideOnKeyboard: true,
-                tabBarShowIcon: true,
-                tabBarShowLabel: true,
+                tabBarLabelVisibilityMode: 'labeled',
                 tabBarAllowFontScaling: true,
                 tabBarAccessibilityLabel: `${route.name} tab`,
                 tabBarButtonTestID: `${route.name.toLowerCase()}-tab-button`,
@@ -47,18 +46,18 @@ const MainTabsNavigator = () => {
                     textTransform: 'none',
                 },
                 tabBarIcon: ({ focused, color }) => {
-                    let iconName: IconName = 'ellipse';
+                    let iconName: IconName = 'circle';
 
                     if (route.name === 'Home') {
-                        iconName = focused ? 'home-sharp' : 'home-outline';
+                        iconName = focused ? 'home-filled' : 'home';
                     }
 
                     if (route.name === 'ExpoUI') {
-                        iconName = focused ? 'apps-sharp' : 'apps-outline';
+                        iconName = focused ? 'apps-filled' : 'apps';
                     }
 
                     if (route.name === 'Profile') {
-                        iconName = focused ? 'person' : 'person-outline';
+                        iconName = focused ? 'person-filled' : 'person';
                     }
 
                     return <Icon name={iconName} size={TAB_ICON_SIZE} color={color} />;

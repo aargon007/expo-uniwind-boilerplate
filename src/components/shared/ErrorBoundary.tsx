@@ -39,7 +39,7 @@ export class ErrorBoundary extends Component<Props, State> {
                 <View className="flex-1 justify-center bg-bg-secondary px-6">
                     <View className="rounded-2xl border border-border bg-card p-6">
                         <View className="mb-6 items-center">
-                            <Icon name="alert-circle-outline" size={48} textClassName="text-error" />
+                            <Icon name="alert-circle" size={48} textClassName="text-error" />
                         </View>
 
                         <Text variant="h4" className="mb-3 text-center">

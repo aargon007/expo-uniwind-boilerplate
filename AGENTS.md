@@ -23,6 +23,7 @@ feature-first folder structure.
 
 ### Current Structure
 
+- `src/features/expo-ui/screens`
 - `src/features/home/components`
 - `src/features/home/screens`
 - `src/features/profile/screens`
@@ -31,8 +32,9 @@ feature-first folder structure.
 - `src/features/posts/hooks`
 - `src/features/posts/screens`
 - `src/store`               ← useUserStore.ts (global stores + selector hooks)
-- `src/components/shared`   ← ErrorBoundary, ScreenHeader, StatusBar, ToastProvider
-- `src/components/ui`       ← Button, Card, Icon, Input, ScreenWrapper, Section, StateView, Text
+- `src/components/expo-ui`  ← @expo/ui universal control exports and types
+- `src/components/shared`   ← ErrorBoundary, QueryLifecycle, ScreenHeader, StatusBar, ToastProvider
+- `src/components/ui`       ← Button, Card, Icon (expo-symbols), Input, ScreenWrapper, Section, StateView, Text
 - `src/lib`                 ← apiClient.ts, queryClient.ts
 - `src/utils`               ← cn.ts, validateEmail.ts
 - `src/navigation`

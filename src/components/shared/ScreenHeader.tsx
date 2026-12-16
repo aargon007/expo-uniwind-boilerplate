@@ -16,7 +16,7 @@ const ScreenHeader = ({ title }: { title?: string }) => {
                 className="h-10 w-10 items-center justify-center rounded-full border border-border bg-card"
                 hitSlop={{ top: 8, bottom: 8, left: 8, right: 8 }}
                 onPress={goBack}>
-                <Icon name="chevron-back" size={20} textClassName="text-text" />
+                <Icon name="chevron-left" size={20} textClassName="text-text" />
             </TouchableOpacity>
 
             <Text className="flex-1 text-center" weight="semibold">

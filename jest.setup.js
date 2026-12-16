@@ -4,4 +4,5 @@ const { jest } = require('@jest/globals');
 jest.mock('uniwind', () => ({
     useResolveClassNames: jest.fn(() => ({})),
     useUniwind: jest.fn(() => ({ theme: 'light' })),
+    withUniwind: jest.fn(Component => Component),
 }));

@@ -40,7 +40,7 @@ const HomeScreen = ({ navigation }: HomeScreenProps) => {
         });
     };
 
-    const themeIcon = <Icon name={theme === 'dark' ? 'sunny-outline' : 'moon-outline'} size={16} textClassName="text-text" />;
+    const themeIcon = <Icon name={theme === 'dark' ? 'sun' : 'moon'} size={16} textClassName="text-text" />;
 
     return (
         <ScreenWrapper>

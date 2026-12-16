@@ -17,7 +17,7 @@ const QueryScreen = () => {
                 <StateView
                     fullScreen
                     loading={!isError && fetchStatus !== 'paused'}
-                    iconName={fetchStatus === 'paused' ? 'cloud-offline-outline' : 'alert-circle-outline'}
+                    iconName={fetchStatus === 'paused' ? 'cloud-off' : 'alert-circle'}
                     title={fetchStatus === 'paused' ? 'You are offline' : isError ? 'Could not load posts' : 'Loading posts'}
                     description={
                         fetchStatus === 'paused'
@@ -55,7 +55,7 @@ const QueryScreen = () => {
                     }
                     ListEmptyComponent={
                         <StateView
-                            iconName="document-text-outline"
+                            iconName="document"
                             title="No posts available"
                             description="Refresh to check for new posts."
                             actionLabel="Refresh"

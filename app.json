@@ -7,10 +7,8 @@
         "orientation": "portrait",
         "userInterfaceStyle": "automatic",
         "icon": "./assets/icon.png",
-        "assetBundlePatterns": ["**/*"],
         "ios": {
             "supportsTablet": true,
-            "requireFullScreen": true,
             "config": {
                 "usesNonExemptEncryption": false
             },
@@ -39,6 +37,9 @@
                 }
             ]
         ],
+        "experiments": {
+            "reactCompiler": true
+        },
         "extra": {
             "eas": {
                 "projectId": ""
